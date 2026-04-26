@@ -1,0 +1,14 @@
+{
+  "name": "TheRJ-PayVault Dev Container",
+  "image": "mcr.microsoft.com/devcontainers/java:17-bullseye",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-spring-boot-dashboard"
+      ]
+    }
+  },
+  "forwardPorts": [8080],
+  "postCreateCommand": "chmod +x mvnw && ./mvnw clean install -DskipTests"
+}
