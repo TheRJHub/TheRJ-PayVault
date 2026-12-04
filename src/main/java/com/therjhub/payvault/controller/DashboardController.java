@@ -1,4 +1,4 @@
-package com.demo.upimesh.controller;
+package com.therjhub.payvault.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;

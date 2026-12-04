@@ -1,13 +1,13 @@
-package com.demo.upimesh;
+package com.therjhub.payvault;
 
-import com.demo.upimesh.crypto.HybridCryptoService;
-import com.demo.upimesh.crypto.ServerKeyHolder;
-import com.demo.upimesh.model.MeshPacket;
-import com.demo.upimesh.model.PaymentInstruction;
-import com.demo.upimesh.model.AccountRepository;
-import com.demo.upimesh.service.BridgeIngestionService;
-import com.demo.upimesh.service.DemoService;
-import com.demo.upimesh.service.IdempotencyService;
+import com.therjhub.payvault.crypto.HybridCryptoService;
+import com.therjhub.payvault.crypto.ServerKeyHolder;
+import com.therjhub.payvault.model.MeshPacket;
+import com.therjhub.payvault.model.PaymentInstruction;
+import com.therjhub.payvault.model.AccountRepository;
+import com.therjhub.payvault.service.BridgeIngestionService;
+import com.therjhub.payvault.service.DemoService;
+import com.therjhub.payvault.service.IdempotencyService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

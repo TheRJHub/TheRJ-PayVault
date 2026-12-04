@@ -1,11 +1,11 @@
-package com.demo.upimesh.service;
+package com.therjhub.payvault.service;
 
-import com.demo.upimesh.crypto.HybridCryptoService;
-import com.demo.upimesh.crypto.ServerKeyHolder;
-import com.demo.upimesh.model.Account;
-import com.demo.upimesh.model.AccountRepository;
-import com.demo.upimesh.model.MeshPacket;
-import com.demo.upimesh.model.PaymentInstruction;
+import com.therjhub.payvault.crypto.HybridCryptoService;
+import com.therjhub.payvault.crypto.ServerKeyHolder;
+import com.therjhub.payvault.model.Account;
+import com.therjhub.payvault.model.AccountRepository;
+import com.therjhub.payvault.model.MeshPacket;
+import com.therjhub.payvault.model.PaymentInstruction;
 import jakarta.annotation.PostConstruct;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

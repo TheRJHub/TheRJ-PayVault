@@ -1,10 +1,10 @@
-package com.demo.upimesh.service;
+package com.therjhub.payvault.service;
 
-import com.demo.upimesh.model.Account;
-import com.demo.upimesh.model.AccountRepository;
-import com.demo.upimesh.model.PaymentInstruction;
-import com.demo.upimesh.model.Transaction;
-import com.demo.upimesh.model.TransactionRepository;
+import com.therjhub.payvault.model.Account;
+import com.therjhub.payvault.model.AccountRepository;
+import com.therjhub.payvault.model.PaymentInstruction;
+import com.therjhub.payvault.model.Transaction;
+import com.therjhub.payvault.model.TransactionRepository;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
