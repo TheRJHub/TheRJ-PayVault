@@ -1,4 +1,4 @@
-package com.demo.upimesh.config;
+package com.therjhub.payvault.config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.scheduling.annotation.EnableScheduling;

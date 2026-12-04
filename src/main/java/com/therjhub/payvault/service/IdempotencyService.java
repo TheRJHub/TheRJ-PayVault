@@ -1,4 +1,4 @@
-package com.demo.upimesh.service;
+package com.therjhub.payvault.service;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.scheduling.annotation.Scheduled;

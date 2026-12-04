@@ -1,8 +1,8 @@
-package com.demo.upimesh.controller;
+package com.therjhub.payvault.controller;
 
-import com.demo.upimesh.crypto.ServerKeyHolder;
-import com.demo.upimesh.model.*;
-import com.demo.upimesh.service.*;
+import com.therjhub.payvault.crypto.ServerKeyHolder;
+import com.therjhub.payvault.model.*;
+import com.therjhub.payvault.service.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

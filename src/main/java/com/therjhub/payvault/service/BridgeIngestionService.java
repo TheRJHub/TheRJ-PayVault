@@ -1,9 +1,9 @@
-package com.demo.upimesh.service;
+package com.therjhub.payvault.service;
 
-import com.demo.upimesh.crypto.HybridCryptoService;
-import com.demo.upimesh.model.MeshPacket;
-import com.demo.upimesh.model.PaymentInstruction;
-import com.demo.upimesh.model.Transaction;
+import com.therjhub.payvault.crypto.HybridCryptoService;
+import com.therjhub.payvault.model.MeshPacket;
+import com.therjhub.payvault.model.PaymentInstruction;
+import com.therjhub.payvault.model.Transaction;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;

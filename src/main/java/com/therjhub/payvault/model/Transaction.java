@@ -1,4 +1,4 @@
-package com.demo.upimesh.model;
+package com.therjhub.payvault.model;
 
 import jakarta.persistence.*;
 

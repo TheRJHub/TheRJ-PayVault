@@ -1,6 +1,6 @@
-package com.demo.upimesh.service;
+package com.therjhub.payvault.service;
 
-import com.demo.upimesh.model.MeshPacket;
+import com.therjhub.payvault.model.MeshPacket;
 
 import java.util.Collection;
 import java.util.Map;
