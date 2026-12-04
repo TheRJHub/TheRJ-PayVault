@@ -10,9 +10,11 @@ A sender with no internet signs and encrypts a payment. Nearby phones relay the 
 
 ## Demo
 
+<!-- Uncomment once docs/demo.gif is recorded:
 ![PayVault demo: inject → gossip ×2 → flush bridges](docs/demo.gif)
+-->
 
-> Flow shown: **Inject into Mesh → Run Gossip Round ×2 → Bridges Upload to Backend**, then balances and the ledger update.
+Open the dashboard ([run locally](#run-locally) or in Codespaces) and click **Inject into Mesh → Run Gossip Round ×2 → Bridges Upload to Backend**. You'll see the packet spread across the virtual phones, then the balances and the ledger update exactly once.
 
 ## Features
 
